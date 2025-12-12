@@ -257,3 +257,5 @@ Para problemas de compilación o consultas sobre la arquitectura, consultar `.gi
 
 ---
 **Última actualización**: Diciembre 2025
+#   w e b - c l i n i c a  
+ 
